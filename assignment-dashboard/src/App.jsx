@@ -1,9 +1,10 @@
-import React from 'react'
+import { useAuth } from './context/AuthContext'
+import Login from './pages/Login'
+import StudentDashboard from './pages/StudentDashboard'
+import AdminDashboard from './pages/AdminDashboard'
 
-const App = () => {
-  return (
-    <div className="text-3xl font-bold text-blue-600">App</div>
-  )
+export default function App() {
+  const { user } = useAuth()
+  if (!user) return <Login />
+  return user.role === 'admin' ? <AdminDashboard /> : <StudentDashboard />
 }
-
-export default App
