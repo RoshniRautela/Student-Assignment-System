@@ -7,10 +7,12 @@ import { AssignmentProvider } from './context/AssignmentContext.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <AuthProvider>
-      <AssignmentProvider>
-        <App />
-      </AssignmentProvider>
-    </AuthProvider>
+    <ErrorBoundary>
+      <AuthProvider>
+        <AssignmentProvider>
+          <App />
+        </AssignmentProvider>
+      </AuthProvider>
+    </ErrorBoundary>
   </StrictMode>
 )
