@@ -38,7 +38,7 @@ A responsive dashboard for a student-assignment system with two roles: **Student
 Requires Node.js 18 or later.
 
 ```bash
-git clone <YOUR_REPO_URL>
+git clone https://github.com/RoshniRautela/Student-Assignment-System
 cd assignment-dashboard
 npm install
 npm run dev
