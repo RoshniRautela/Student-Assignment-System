@@ -70,7 +70,7 @@ export default function AssignmentForm({ assignment, onSave, onCancel }) {
         onSubmit={handleSubmit}
         onClick={(e) => e.stopPropagation()}
         noValidate
-        className="w-full max-w-lg rounded-xl bg-white p-6 shadow-xl"
+        className="w-full max-w-lg rounded-xl bg-white dark:bg-slate-800 p-6 shadow-xl"
       >
         <h2 id="form-title" className="text-lg font-semibold text-slate-900">
           {assignment ? 'Edit assignment' : 'New assignment'}

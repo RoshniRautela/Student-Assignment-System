@@ -1,5 +1,5 @@
 const selectCls =
-  'rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500'
+  'rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-200 dark:focus:ring-indigo-400'
 
 export default function AssignmentFilters({ filters, onChange }) {
   const set = (key) => (e) => onChange({ ...filters, [key]: e.target.value })

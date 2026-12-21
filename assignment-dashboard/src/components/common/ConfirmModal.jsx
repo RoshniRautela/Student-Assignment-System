@@ -19,7 +19,7 @@ export default function ConfirmModal({ open, title, message, confirmText, onConf
         role="dialog"
         aria-modal="true"
         aria-labelledby="modal-title"
-        className="w-full max-w-sm rounded-xl bg-white p-6 shadow-xl"
+        className="w-full max-w-sm rounded-xl bg-white p-6 shadow-xl dark:bg-slate-800"
         onClick={(e) => e.stopPropagation()}
       >
         <h2 id="modal-title" className="text-lg font-semibold text-slate-900">{title}</h2>

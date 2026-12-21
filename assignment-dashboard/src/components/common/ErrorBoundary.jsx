@@ -22,7 +22,7 @@ export default class ErrorBoundary extends Component {
 
     return (
       <main className="flex min-h-screen items-center justify-center bg-slate-50 p-4">
-        <div role="alert" className="w-full max-w-md rounded-xl bg-white p-6 text-center shadow">
+        <div role="alert" className="w-full max-w-md rounded-xl bg-white dark:bg-slate-800 p-6 text-center shadow">
           <h1 className="text-xl font-bold text-slate-900">Something went wrong</h1>
           <p className="mt-2 text-sm text-slate-600">
             The app hit an unexpected error. You can reload the page, or reset the demo data if

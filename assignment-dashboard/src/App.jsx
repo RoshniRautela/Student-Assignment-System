@@ -3,11 +3,12 @@ import { isStorageAvailable } from './utils/storage'
 import Login from './pages/Login'
 import StudentDashboard from './pages/StudentDashboard'
 import AdminDashboard from './pages/AdminDashboard'
+import useTheme from './hooks/useTheme'
 
 const storageOk = isStorageAvailable()
-
 export default function App() {
   const { user } = useAuth()
+  useTheme()
 
   return (
     <>

@@ -10,7 +10,7 @@ export default function AssignmentCard({ assignment, status, onSubmit }) {
 
   return (
     <article
-      className={`rounded-xl border bg-white p-5 shadow-sm ${
+      className={`rounded-xl border bg-white dark:bg-slate-800 p-5 shadow-sm ${
         overdue ? 'border-red-300' : 'border-slate-200'
       }`}
     >

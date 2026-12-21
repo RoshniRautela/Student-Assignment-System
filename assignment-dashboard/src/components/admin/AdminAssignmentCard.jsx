@@ -17,7 +17,7 @@ export default function AdminAssignmentCard({ assignment, onEdit, onDelete }) {
     .filter(Boolean)
 
   return (
-    <article className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+    <article className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm dark:bg-slate-800 dark:border-slate-700">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <h3 className="font-semibold text-slate-900">{assignment.title}</h3>

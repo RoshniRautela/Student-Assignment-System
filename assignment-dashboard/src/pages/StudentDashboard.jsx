@@ -60,7 +60,7 @@ export default function StudentDashboard() {
           </div>
         ) : (
           <>
-            <div className="mb-6 rounded-xl bg-white p-4 shadow-sm">
+            <div className="mb-6 rounded-xl bg-white p-4 shadow-sm dark:bg-slate-800">
               <ProgressBar done={done} total={mine.length} />
             </div>
 
